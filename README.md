@@ -37,3 +37,21 @@ This experiment demonstrates VLAN configuration and inter-VLAN routing using Rou
 - Inter-VLAN communication
 - Router-on-a-Stick configuration
 - Automatic IP assignment
+
+- # VLAN and Router-on-a-Stick Configuration
+
+This experiment demonstrates VLAN configuration and inter-VLAN routing using Router-on-a-Stick in Cisco Packet Tracer.
+
+## Features
+- Multiple VLAN setup
+- Inter-VLAN communication
+- Router-on-a-Stick configuration
+- Automatic IP assignment
+
+# Access Control List (ACL) Configuration
+
+This experiment demonstrates basic network security implementation using ACL in Cisco Packet Tracer to control traffic between networks.
+
+# VPN Configuration using Cisco Packet Tracer
+
+This experiment demonstrates a basic VPN tunnel setup where a remote PC securely connects to the main office network.
